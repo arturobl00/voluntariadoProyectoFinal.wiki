@@ -1,5 +1,5 @@
-Welcome to the voluntariadoProyectoFinal wiki!
-[Información general](https://developer.mozilla.org/es/docs/Web/JavaScript/Language_overview#informaci%C3%B3n_general)
+# Bienvenido a voluntariadoProyectoFinal wiki!
+## [Información general](https://developer.mozilla.org/es/docs/Web/JavaScript/Language_overview#informaci%C3%B3n_general)
 JavaScript es un lenguaje dinámico múltiparadigma con tipos y operadores, objetos estándar integrados y métodos. Su sintaxis se basa en los lenguajes Java y C — muchas estructuras de esos lenguajes también se aplican a JavaScript. JavaScript admite la programación orientada a objetos con prototipos de objetos, en lugar de clases (consulta más información sobre herencia prototípica y ES2015 clases. JavaScript también admite la programación funcional — debido a que son objetos, las funciones se pueden almacenar en variables y pasarse como cualquier otro objeto.
 
 Comencemos observando los componentes básicos de cualquier lenguaje: los tipos. Los programas JavaScript manipulan valores, y todos esos valores pertenecen a un tipo. Los tipos de JavaScript son:
