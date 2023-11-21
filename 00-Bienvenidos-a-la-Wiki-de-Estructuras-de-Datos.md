@@ -11,3 +11,6 @@ No importa si eres principiante o tienes experiencia previa en el tema, este wik
 Te invitamos a explorar las diferentes secciones del wiki, hacer preguntas, compartir tus ideas y contribuir con tus propios conocimientos. Juntos, podemos enriquecer este espacio y convertirlo en una invaluable herramienta de aprendizaje.
 
 ¡Una vez más, bienvenidos al wiki de la materia Estructura de Datos! Estamos emocionados de tener la oportunidad de acompañarte en tu viaje de aprendizaje y crecimiento. ¡Disfruta y aprovecha al máximo esta experiencia!
+
+![image](https://github.com/arturobl00/voluntariadoProyectoFinal/assets/44816412/142329f9-c335-4870-94ab-9b8b994ce0d9)
+
